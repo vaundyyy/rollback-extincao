@@ -1,7 +1,7 @@
 -- ============================================================================
 -- ARQUIVO: 05_views_relatorios.sql
 -- PROJETO: Gestão de Biodiversidade e Espécies Ameaçadas (PostgreSQL)
--- FRENTE 3: Views Analíticas e Camada de Proteção (Compatível com v1 / Idempotente)
+-- FRENTE 3: Views Analíticas e Camada de Proteção (Idempotente)
 -- ============================================================================
 
 -- ============================================================================
